@@ -14,7 +14,7 @@ export const ASSET_PATHS = {
   bedsideDrawer: "./assets/bedside-drawer.png",
   giftClosed: "./assets/gift-closed.png",
   giftOpen: "./assets/gift-open.png",
-  indicator: "./assets/indicator.png",
+  indicator: "./assets/indicator-gift.png",
   meyme: "./assets/meyme.png",
   santa: "./assets/santa.png",
   reshi: "./assets/reshi.png",
