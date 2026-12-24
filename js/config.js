@@ -146,7 +146,7 @@ export const CONFIG = {
     sheetCols: 4,
     sheetRows: 4,
     title: "Siopao",
-    message: "Woof! Siopao wags his tail so hard his whole body bounces."
+    message: "Woof! Siopao wags her tail so hard her whole body bounces."
   },
   achi: {
     x: 224,
