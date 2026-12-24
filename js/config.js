@@ -71,11 +71,14 @@ export const CONFIG = {
     title: "Reshi's Note",
     lockedMessage: "A cozy bedside drawer. Talk to Reshi first and see what he has to say.",
     noteMessage:
-      "Hey Meyme,\n\n" +
-      "I wanted to leave this somewhere quiet so you could read it without rushing. " +
-      "Thank you for every laugh, every late night talk, and every moment you kept showing up even when things felt heavy.\n\n" +
-      "You deserve softness, good rest, and people in your corner who celebrate you, not just on holidays, but every single day.\n\n" +
-      "Reshi"
+      "Merry Christmas, baby!\n\n" +
+      "I just want to tell you that I'm really happy, like, super happy, that you came into my life. " +
+      "In fact, this has to be one of my happiest Christmas celebrations because of you. " +
+      "It's very difficult to ask for or even think of a gift when somebody asks me, but right now, I can just say na ikaw akong gusto na gift, and yes, nabigay yun sa'kin.\n\n" +
+      "There's so much I want to tell you right now, and I want to spend time with you, especially pag Christmas. " +
+      "I promise we'll be spending lots of holidays together. " +
+      "You've been my source of inspiration in 2026, and now that New Year's coming, you'll be my 2027 as well.\n\n" +
+      "I miss you. Merry Christmas, and mwaaa!"
   },
   player: {
     x: 244,
